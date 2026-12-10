@@ -19,7 +19,7 @@ button{
     color:white;
     border:none;
     border-radius: 5px;
-    min-width: 105px;
+    min-width: 102px;
 }
 @media (hover: hover) {
   button{
@@ -151,7 +151,7 @@ input{
   display: flex;
   flex-direction: row-reverse;
   flex-wrap: wrap;
-  gap:10px;
+  gap:7px;
   padding-top: 1rem;
 }
 .product-template-buttons button{
